@@ -394,7 +394,7 @@ export function Results({ a, page, edit }) {
         </article>
       )}
       <p>
-        ProblemForge AI · Organiser review only. No code was executed. Estimates
+        VerdictX · Organiser review only. No code was executed. Estimates
         and suggestions require independent verification. Human approval is
         required.
       </p>

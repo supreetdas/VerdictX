@@ -76,6 +76,6 @@ if (process.argv[1]?.endsWith("server.mjs")) {
       ).middlewares,
     );
   app.listen(Number(process.env.PORT || 5173), "127.0.0.1", () =>
-    console.log("ProblemForge http://127.0.0.1:" + (process.env.PORT || 5173)),
+    console.log("VerdictX http://127.0.0.1:" + (process.env.PORT || 5173)),
   );
 }

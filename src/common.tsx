@@ -27,7 +27,7 @@ export function Logo() {
   return (
     <a href="#home" className="logo">
       <img src="/forge.svg" width="34" />
-      ProblemForge <span>AI</span>
+      VerdictX
     </a>
   );
 }
@@ -93,7 +93,7 @@ export function Safety() {
     <section id="safety">
       <h2>Responsible AI & fair competition</h2>
       <p>
-        ProblemForge is for authorised pre-publication review. There is no
+        VerdictX is for authorised pre-publication review. There is no
         public feed, live contest assistant or uploaded code execution.
         Organisers make the final decision.
       </p>

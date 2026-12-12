@@ -183,7 +183,7 @@ export function Landing({ demo }) {
         </section>
         <Safety />
         <footer>
-          ProblemForge AI &nbsp; / &nbsp; Better problems. Fairer contests.
+          VerdictX &nbsp; / &nbsp; Better problems. Fairer contests.
         </footer>
       </main>
     </div>

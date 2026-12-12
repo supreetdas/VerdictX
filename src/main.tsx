@@ -58,7 +58,7 @@ function download(a) {
   link.href = URL.createObjectURL(
     new Blob([JSON.stringify(a, null, 2)], { type: "application/json" }),
   );
-  link.download = "ProblemForge-" + a.id + ".json";
+  link.download = "VerdictX-" + a.id + ".json";
   link.click();
   setTimeout(() => URL.revokeObjectURL(link.href), 2000);
 }
@@ -296,7 +296,7 @@ function App() {
           >
             <Menu />
           </button>
-          <small>ProblemForge AI &nbsp; / &nbsp; Organiser</small>
+          <small>VerdictX &nbsp; / &nbsp; Organiser</small>
           <small>
             {review && a?.ai
               ? "Gemini + local checks"

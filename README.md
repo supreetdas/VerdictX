@@ -1,4 +1,4 @@
-# ProblemForge AI
+# VerdictX
 
 **Break the problem before it breaks the contest.**
 
@@ -15,7 +15,7 @@ npm ci
 npm run dev
 ```
 
-Open [ProblemForge AI](http://127.0.0.1:5173). One loopback Express process serves the API and the Vite frontend. On Windows, use `npm.cmd` if PowerShell blocks npm scripts.
+Open [VerdictX](http://127.0.0.1:5173). One loopback Express process serves the API and the Vite frontend. On Windows, use `npm.cmd` if PowerShell blocks npm scripts.
 
 For a production build, stop the dev server or choose a different PORT, then run the following.
 
